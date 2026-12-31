@@ -93,3 +93,13 @@ The goal is to make invoice verification more transparent and efficient while ke
 - [Dependencies](requirements.txt)
 
 The prototype supports invoice uploading, OCR-based extraction, rule-based verification, risk identification, human review, and audit history.
+
+## Optional Extra Credit
+
+### Extra Task 1 – Prototype User Testing (10 Marks)
+
+**Status:** Report Prepared
+
+**Submission:** [Extra_Task_1_User_Testing_Report.pdf](Extra_Task_1_User_Testing_Report.pdf)
+
+The report documents prototype testing, feedback, identified usability issues, improvements, and before-and-after screenshots.
