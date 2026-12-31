@@ -122,3 +122,21 @@ Two additional failure scenarios were addressed in VerifyFlow AI:
 These improvements help reduce incorrect invoice verification and ensure that questionable invoices receive human attention.
 
 **Deliverable:** `Extra_Task_3_AI_Failure_Scenarios.md`
+
+## Extra Task 4 – Staged Rollout Strategy
+
+Created a phased rollout strategy for VerifyFlow AI covering:
+
+- Phase 1: Internal Testing
+- Phase 2: Small Pilot
+- Phase 3: Controlled Expansion
+- Phase 4: Full Deployment
+
+The strategy also covers human approval, risk management, monitoring, rollback planning, and success metrics.
+
+**Deliverable:** `Extra_Task_4_Staged_Rollout_Strategy.md`
+
+
+## Current Status and Limitations
+
+The core VerifyFlow AI prototype and the main assignment tasks have been completed. Some edge cases may still need further testing, and AI verification results are not guaranteed to be fully accurate. The prototype is not yet production-ready and requires human review before payment decisions.
