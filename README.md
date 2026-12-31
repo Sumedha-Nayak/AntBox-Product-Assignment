@@ -103,3 +103,11 @@ The prototype supports invoice uploading, OCR-based extraction, rule-based verif
 **Submission:** [Extra_Task_1_User_Testing_Report.pdf](Extra_Task_1_User_Testing_Report.pdf)
 
 The report documents prototype testing, feedback, identified usability issues, improvements, and before-and-after screenshots.
+
+### Extra Task 2 – Third Competitor Analysis (10 Marks)
+
+**Competitor:** Vic.ai
+
+**Submission:** [Extra_Task_2_Third_Competitor_Analysis.md](Extra_Task_2_Third_Competitor_Analysis.md)
+
+The report analyses Vic.ai's invoice processing, purchase order matching, approval workflows, strengths, limitations and potential improvements for VerifyFlow AI.
