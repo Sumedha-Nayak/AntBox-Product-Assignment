@@ -68,3 +68,28 @@ VerifyFlow AI is a prototype. It uses OCR and rule-based verification checks to 
 ## Project Purpose
 
 The goal is to make invoice verification more transparent and efficient while keeping human oversight central to financial decisions.
+
+## Assignment Deliverables
+
+| Task | Deliverable | Status |
+|---|---|---|
+| Task A | User Research | Completed |
+| Task B | Competitive Analysis | Completed |
+| Task C | Product Requirements Document and Strategy | Completed |
+| Task D | VerifyFlow AI – Working Application and Source Code | Completed |
+| Task E | Metrics and Experiment Plan | Completed |
+
+### Task D – VerifyFlow AI Prototype
+
+**Live Application:** [Launch VerifyFlow AI](https://antbox-appuct-assignment-bxwfmuxcmwbttpqbuqv5fn.streamlit.app/)
+
+**Main Application File:** [app.py](app.py)
+
+**Source Code:**
+- [Components](components/)
+- [Database](database/)
+- [Data](data/)
+- [Streamlit Configuration](.streamlit/)
+- [Dependencies](requirements.txt)
+
+The prototype supports invoice uploading, OCR-based extraction, rule-based verification, risk identification, human review, and audit history.
