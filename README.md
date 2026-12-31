@@ -111,3 +111,14 @@ The report documents prototype testing, feedback, identified usability issues, i
 **Submission:** [Extra_Task_2_Third_Competitor_Analysis.md](Extra_Task_2_Third_Competitor_Analysis.md)
 
 The report analyses Vic.ai's invoice processing, purchase order matching, approval workflows, strengths, limitations and potential improvements for VerifyFlow AI.
+
+## Extra Task 3 – Additional AI Failure Scenarios
+
+Two additional failure scenarios were addressed in VerifyFlow AI:
+
+1. **Invoice Number Conflict:** The system distinguishes duplicate invoices from the same vendor and invoice-number conflicts involving different vendors.
+2. **Invalid Invoice Date:** The system identifies missing, invalid, and ambiguous invoice dates and flags them for manual review.
+
+These improvements help reduce incorrect invoice verification and ensure that questionable invoices receive human attention.
+
+**Deliverable:** `Extra_Task_3_AI_Failure_Scenarios.md`
