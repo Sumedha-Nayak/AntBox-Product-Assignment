@@ -1,2 +1,70 @@
-# AntBox-Product-Assignment
-AI-powered invoice verification assistant – Product assignment
+# VerifyFlow AI – AI-Powered Invoice Verification Assistant
+
+VerifyFlow AI is a prototype application designed to help small and medium-sized businesses verify invoices more efficiently. It extracts invoice information, checks for missing details and discrepancies, highlights potential risks, and supports human review before a decision is made.
+
+## Key Features
+
+- Invoice Upload: Upload PDF and image invoices.
+- OCR Extraction: Extract invoice details using RapidOCR.
+- Invoice Verification: Identify missing information, amount discrepancies, and potential tax issues.
+- Risk Assessment: Highlight potential invoice risks.
+- Human Review: Approve, reject, or request further review.
+- Purchase Order Management: Add and view purchase orders.
+- Dashboard: View invoice metrics and verification summaries.
+- Audit History: Maintain a record of review actions and decisions.
+- Database: Store invoice and review information using SQLite.
+
+## Technology Stack
+
+- Python
+- Streamlit
+- RapidOCR
+- PyMuPDF
+- SQLite
+- Pandas
+- Plotly
+
+## Project Structure
+
+- app.py
+- components/
+- database/
+- data/
+- .streamlit/
+- requirements.txt
+- README.md
+- START_APP.bat
+
+## Installation and Setup
+
+1. Clone this repository:
+
+git clone https://github.com/Sumedha-Nayak/AntBox-Product-Assignment.git
+
+2. Open the project directory:
+
+cd AntBox-Product-Assignment
+
+3. Create a virtual environment:
+
+python -m venv venv
+
+4. Activate it on Windows:
+
+venv\Scripts\activate
+
+5. Install dependencies:
+
+pip install -r requirements.txt
+
+6. Run the application:
+
+streamlit run app.py
+
+## Important Note
+
+VerifyFlow AI is a prototype. It uses OCR and rule-based verification checks to identify potential invoice issues. It does not independently authorize or execute payments. Final decisions remain with human reviewers.
+
+## Project Purpose
+
+The goal is to make invoice verification more transparent and efficient while keeping human oversight central to financial decisions.
